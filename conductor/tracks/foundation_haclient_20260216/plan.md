@@ -1,0 +1,31 @@
+# Implementation Plan: System Foundation & Home Assistant Client
+
+## Phase 1: Environment Setup & Project Initialization
+- [ ] Task: Project Scaffolding with `uv`
+    - [ ] Initialize Python project with `uv init`
+    - [ ] Install base dependencies: `langgraph`, `pydantic`, `httpx`, `python-dotenv`, `pytest`, `pytest-cov`, `pytest-asyncio`
+- [ ] Task: Docker Infrastructure
+    - [ ] Create `Dockerfile` optimized for Raspberry Pi 5 (Python slim image)
+    - [ ] Create `.dockerignore`
+- [ ] Task: Conductor - User Manual Verification 'Environment Setup' (Protocol in workflow.md)
+
+## Phase 2: Multi-Agent State Foundation
+- [ ] Task: LangGraph State Definition
+    - [ ] Write Tests: Define and validate the shared state Pydantic model
+    - [ ] Implement Feature: Create the state model (lighting, climate, power state)
+- [ ] Task: Minimal Graph Setup
+    - [ ] Write Tests: Ensure the graph correctly transitions between nodes
+    - [ ] Implement Feature: Set up a basic LangGraph state machine with an entry node
+- [ ] Task: Conductor - User Manual Verification 'State Foundation' (Protocol in workflow.md)
+
+## Phase 3: Home Assistant API Client
+- [ ] Task: Authentication and Base Client
+    - [ ] Write Tests: Mock HA API and test authentication with Long-Lived Access Token
+    - [ ] Implement Feature: Create the `HomeAssistantClient` with `httpx` for authenticated requests
+- [ ] Task: Sensor State Fetching
+    - [ ] Write Tests: Mock responses for various HA entities (light, binary_sensor, sensor)
+    - [ ] Implement Feature: Implement `get_entity_state` method in the client
+- [ ] Task: Service Call Implementation
+    - [ ] Write Tests: Mock HA service calls for lights and climate
+    - [ ] Implement Feature: Implement `call_service` method for triggering HA actions
+- [ ] Task: Conductor - User Manual Verification 'Home Assistant Client' (Protocol in workflow.md)
