@@ -1,0 +1,8 @@
+{
+  "track_id": "light_assistant_pilot_20260216",
+  "type": "feature",
+  "status": "new",
+  "created_at": "2026-02-16T00:45:00Z",
+  "updated_at": "2026-02-16T00:45:00Z",
+  "description": "Implement the Light Assistant pilot for the Cucina & Sala Da Pranzo zone, featuring reinforcement learning from user manual overrides stored in ChromaDB."
+}

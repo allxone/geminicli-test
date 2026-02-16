@@ -1,0 +1,43 @@
+# Implementation Plan: Light Assistant Pilot (Cucina & Sala Da Pranzo)
+
+## Phase 1: Memory Persistence (ChromaDB Integration)
+- [ ] Task: ChromaDB Setup
+    - [ ] Write Tests: Ensure ChromaDB can initialize and store/retrieve simple preference vectors
+    - [ ] Implement Feature: Create a `MemoryManager` class to wrap ChromaDB operations
+- [ ] Task: Preference Schema Definition
+    - [ ] Write Tests: Validate the metadata schema for storing "corrections" (timestamp, luminosity, presence, entity_id)
+    - [ ] Implement Feature: Define the vector schema for light preferences
+- [ ] Task: Conductor - User Manual Verification 'Memory Persistence' (Protocol in workflow.md)
+
+## Phase 2: LangGraph Integration (Light Assistant Node)
+- [ ] Task: Light Assistant Node Implementation
+    - [ ] Write Tests: Ensure the `light_assistant` node correctly processes state and returns commands
+    - [ ] Implement Feature: Add the `light_assistant` node to the existing graph foundation
+- [ ] Task: State Expansion
+    - [ ] Write Tests: Validate that the shared state correctly holds data for the Cucina zone
+    - [ ] Implement Feature: Update `HomeState` to include detailed luminosity and presence flags for the pilot zone
+- [ ] Task: Conductor - User Manual Verification 'LangGraph Integration' (Protocol in workflow.md)
+
+## Phase 3: Automation Logic & Home Assistant Coordination
+- [ ] Task: Presence-Based Lighting Logic
+    - [ ] Write Tests: Mock HA states and verify the agent triggers `turn_on`/`turn_off` correctly
+    - [ ] Implement Feature: Implement the core logic for `binary_sensor.cucina_picomotion` and `input_boolean.cucina_occupato`
+- [ ] Task: Adaptive Luminosity Control
+    - [ ] Write Tests: Verify lights only turn on if luminosity is below the current learned threshold
+    - [ ] Implement Feature: Integrate real luminosity sensor data into the decision logic
+- [ ] Task: Conductor - User Manual Verification 'Automation Logic' (Protocol in workflow.md)
+
+## Phase 4: Learning System (Manual Overrides)
+- [ ] Task: Override Detection
+    - [ ] Write Tests: Ensure `event.cucina_switch_button_*` events are captured and identified as "corrections"
+    - [ ] Implement Feature: Implement the override listener using the `HomeAssistantClient`
+- [ ] Task: Reinforcement Learning Implementation
+    - [ ] Write Tests: Verify that successive manual overrides shift the activation threshold in ChromaDB
+    - [ ] Implement Feature: Create the feedback loop that updates preference weights based on user corrections
+- [ ] Task: Conductor - User Manual Verification 'Learning System' (Protocol in workflow.md)
+
+## Phase 5: Final Pilot Integration
+- [ ] Task: Pilot Deployment
+    - [ ] Write Tests: Integration test for the full cycle (Motion -> Light -> Manual Override -> Threshold Shift)
+    - [ ] Implement Feature: Finalize `main.py` to run the Light Assistant pilot in the background
+- [ ] Task: Conductor - User Manual Verification 'Final Pilot Integration' (Protocol in workflow.md)
