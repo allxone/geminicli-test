@@ -13,9 +13,9 @@
 - [x] Task: LangGraph State Definition [2c057d1]
     - [x] Write Tests: Define and validate the shared state Pydantic model
     - [x] Implement Feature: Create the state model (lighting, climate, power state)
-- [ ] Task: Minimal Graph Setup
-    - [ ] Write Tests: Ensure the graph correctly transitions between nodes
-    - [ ] Implement Feature: Set up a basic LangGraph state machine with an entry node
+- [x] Task: Minimal Graph Setup [369a0c6]
+    - [x] Write Tests: Ensure the graph correctly transitions between nodes
+    - [x] Implement Feature: Set up a basic LangGraph state machine with an entry node
 - [ ] Task: Conductor - User Manual Verification 'State Foundation' (Protocol in workflow.md)
 
 ## Phase 3: Home Assistant API Client
