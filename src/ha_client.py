@@ -17,3 +17,16 @@ class HomeAssistantClient:
                 return response.status_code == 200
             except httpx.RequestError:
                 return False
+
+    async def get_entity_state(self, entity_id: str) -> Optional[dict]:
+        async with httpx.AsyncClient() as client:
+            try:
+                response = await client.get(
+                    f"{self.base_url}/api/states/{entity_id}", 
+                    headers=self.headers
+                )
+                if response.status_code == 200:
+                    return response.json()
+                return None
+            except httpx.RequestError:
+                return None
