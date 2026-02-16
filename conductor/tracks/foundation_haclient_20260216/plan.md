@@ -28,6 +28,6 @@
 - [x] Task: Service Call Implementation [f845477]
     - [x] Write Tests: Mock HA service calls for lights and climate
     - [x] Implement Feature: Implement `call_service` method for triggering HA actions
-- [ ] Task: Real Environment Verification
-    - [ ] Implement Feature: Update `main.py` to test real connection and list entities
+- [x] Task: Real Environment Verification [769167a]
+    - [x] Implement Feature: Update `main.py` to test real connection and list entities
 - [ ] Task: Conductor - User Manual Verification 'Home Assistant Client' (Protocol in workflow.md)
