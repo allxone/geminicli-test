@@ -1,0 +1,15 @@
+# Environments
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Docker
+.dockerignore
+Dockerfile
+
+# Conductor / Workspace
+.gemini/
+.geminiignore
+node_modules/
+package-lock.json
