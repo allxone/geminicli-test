@@ -1,9 +1,9 @@
 # Implementation Plan: System Foundation & Home Assistant Client
 
 ## Phase 1: Environment Setup & Project Initialization
-- [ ] Task: Project Scaffolding with `uv`
-    - [ ] Initialize Python project with `uv init`
-    - [ ] Install base dependencies: `langgraph`, `pydantic`, `httpx`, `python-dotenv`, `pytest`, `pytest-cov`, `pytest-asyncio`
+- [x] Task: Project Scaffolding with `uv` [e5d8ed6]
+    - [x] Initialize Python project with `uv init`
+    - [x] Install base dependencies: `langgraph`, `pydantic`, `httpx`, `python-dotenv`, `pytest`, `pytest-cov`, `pytest-asyncio`
 - [ ] Task: Docker Infrastructure
     - [ ] Create `Dockerfile` optimized for Raspberry Pi 5 (Python slim image)
     - [ ] Create `.dockerignore`
