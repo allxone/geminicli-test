@@ -6,7 +6,7 @@
     - [x] Install base dependencies: `langgraph`, `pydantic`, `httpx`, `python-dotenv`, `pytest`, `pytest-cov`, `pytest-asyncio`
 - [x] Task: Docker Infrastructure [096172b]
     - [x] Create `Dockerfile` optimized for Raspberry Pi 5 (Python slim image)
-    - [x] Create `.dockerignore`
+    - [x_] Create `.dockerignore`
 - [x] Task: Conductor - User Manual Verification 'Environment Setup' (Protocol in workflow.md) [6fb5e76]
 
 ## Phase 2: Multi-Agent State Foundation [checkpoint: 5896647]
@@ -22,10 +22,12 @@
 - [x] Task: Authentication and Base Client [e31444d]
     - [x] Write Tests: Mock HA API and test authentication with Long-Lived Access Token
     - [x] Implement Feature: Create the `HomeAssistantClient` with `httpx` for authenticated requests
-- [ ] Task: Sensor State Fetching
-    - [ ] Write Tests: Mock responses for various HA entities (light, binary_sensor, sensor)
-    - [ ] Implement Feature: Implement `get_entity_state` method in the client
-- [ ] Task: Service Call Implementation
-    - [ ] Write Tests: Mock HA service calls for lights and climate
-    - [ ] Implement Feature: Implement `call_service` method for triggering HA actions
+- [x] Task: Sensor State Fetching [6b49865]
+    - [x] Write Tests: Mock responses for various HA entities (light, binary_sensor, sensor)
+    - [x] Implement Feature: Implement `get_entity_state` method in the client
+- [x] Task: Service Call Implementation [f845477]
+    - [x] Write Tests: Mock HA service calls for lights and climate
+    - [x] Implement Feature: Implement `call_service` method for triggering HA actions
+- [ ] Task: Real Environment Verification
+    - [ ] Implement Feature: Update `main.py` to test real connection and list entities
 - [ ] Task: Conductor - User Manual Verification 'Home Assistant Client' (Protocol in workflow.md)
