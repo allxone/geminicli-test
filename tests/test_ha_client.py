@@ -62,3 +62,34 @@ async def test_get_entity_state_not_found():
         state = await client.get_entity_state(entity_id)
         
         assert state is None
+
+@pytest.mark.asyncio
+async def test_call_service_success():
+    url = "http://192.168.86.250:8123"
+    token = "fake_token"
+    domain = "light"
+    service = "turn_on"
+    service_data = {"entity_id": "light.living_room", "brightness": 255}
+    
+    with respx.mock(base_url=url) as respx_mock:
+        respx_mock.post(f"/api/services/{domain}/{service}").mock(return_value=Response(200, json=[{"entity_id": "light.living_room"}]))
+        
+        client = HomeAssistantClient(base_url=url, token=token)
+        result = await client.call_service(domain, service, service_data)
+        
+        assert result is True
+
+@pytest.mark.asyncio
+async def test_call_service_failure():
+    url = "http://192.168.86.250:8123"
+    token = "fake_token"
+    domain = "light"
+    service = "turn_on"
+    
+    with respx.mock(base_url=url) as respx_mock:
+        respx_mock.post(f"/api/services/{domain}/{service}").mock(return_value=Response(500))
+        
+        client = HomeAssistantClient(base_url=url, token=token)
+        result = await client.call_service(domain, service)
+        
+        assert result is False

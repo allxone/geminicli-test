@@ -30,3 +30,15 @@ class HomeAssistantClient:
                 return None
             except httpx.RequestError:
                 return None
+
+    async def call_service(self, domain: str, service: str, service_data: Optional[dict] = None) -> bool:
+        async with httpx.AsyncClient() as client:
+            try:
+                response = await client.post(
+                    f"{self.base_url}/api/services/{domain}/{service}",
+                    headers=self.headers,
+                    json=service_data or {}
+                )
+                return response.status_code == 200
+            except httpx.RequestError:
+                return False
