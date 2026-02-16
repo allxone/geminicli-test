@@ -1,0 +1,19 @@
+import httpx
+from typing import Optional
+
+class HomeAssistantClient:
+    def __init__(self, base_url: str, token: str):
+        self.base_url = base_url.rstrip("/")
+        self.token = token
+        self.headers = {
+            "Authorization": f"Bearer {token}",
+            "Content-Type": "application/json",
+        }
+
+    async def check_api_status(self) -> bool:
+        async with httpx.AsyncClient() as client:
+            try:
+                response = await client.get(f"{self.base_url}/api/", headers=self.headers)
+                return response.status_code == 200
+            except httpx.RequestError:
+                return False
