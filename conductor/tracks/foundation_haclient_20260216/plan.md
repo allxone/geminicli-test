@@ -1,13 +1,13 @@
 # Implementation Plan: System Foundation & Home Assistant Client
 
-## Phase 1: Environment Setup & Project Initialization
+## Phase 1: Environment Setup & Project Initialization [checkpoint: 6fb5e76]
 - [x] Task: Project Scaffolding with `uv` [e5d8ed6]
     - [x] Initialize Python project with `uv init`
     - [x] Install base dependencies: `langgraph`, `pydantic`, `httpx`, `python-dotenv`, `pytest`, `pytest-cov`, `pytest-asyncio`
 - [x] Task: Docker Infrastructure [096172b]
     - [x] Create `Dockerfile` optimized for Raspberry Pi 5 (Python slim image)
     - [x] Create `.dockerignore`
-- [ ] Task: Conductor - User Manual Verification 'Environment Setup' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Environment Setup' (Protocol in workflow.md) [6fb5e76]
 
 ## Phase 2: Multi-Agent State Foundation
 - [ ] Task: LangGraph State Definition
