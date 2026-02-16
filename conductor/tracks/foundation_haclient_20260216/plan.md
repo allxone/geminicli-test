@@ -18,7 +18,7 @@
     - [x] Implement Feature: Set up a basic LangGraph state machine with an entry node
 - [x] Task: Conductor - User Manual Verification 'State Foundation' (Protocol in workflow.md) [5896647]
 
-## Phase 3: Home Assistant API Client
+## Phase 3: Home Assistant API Client [checkpoint: 0abbdb7]
 - [x] Task: Authentication and Base Client [e31444d]
     - [x] Write Tests: Mock HA API and test authentication with Long-Lived Access Token
     - [x] Implement Feature: Create the `HomeAssistantClient` with `httpx` for authenticated requests
@@ -30,4 +30,4 @@
     - [x] Implement Feature: Implement `call_service` method for triggering HA actions
 - [x] Task: Real Environment Verification [769167a]
     - [x] Implement Feature: Update `main.py` to test real connection and list entities
-- [ ] Task: Conductor - User Manual Verification 'Home Assistant Client' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Home Assistant Client' (Protocol in workflow.md) [0abbdb7]
