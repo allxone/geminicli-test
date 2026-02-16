@@ -19,9 +19,9 @@
 - [x] Task: Conductor - User Manual Verification 'State Foundation' (Protocol in workflow.md) [5896647]
 
 ## Phase 3: Home Assistant API Client
-- [ ] Task: Authentication and Base Client
-    - [ ] Write Tests: Mock HA API and test authentication with Long-Lived Access Token
-    - [ ] Implement Feature: Create the `HomeAssistantClient` with `httpx` for authenticated requests
+- [x] Task: Authentication and Base Client [e31444d]
+    - [x] Write Tests: Mock HA API and test authentication with Long-Lived Access Token
+    - [x] Implement Feature: Create the `HomeAssistantClient` with `httpx` for authenticated requests
 - [ ] Task: Sensor State Fetching
     - [ ] Write Tests: Mock responses for various HA entities (light, binary_sensor, sensor)
     - [ ] Implement Feature: Implement `get_entity_state` method in the client
