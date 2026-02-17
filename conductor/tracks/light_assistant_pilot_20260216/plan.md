@@ -18,14 +18,14 @@
     - [x] Implement Feature: Update `HomeState` to include detailed luminosity and presence flags for the pilot zone
 - [x] Task: Conductor - User Manual Verification 'LangGraph Integration' (Protocol in workflow.md) [6e6d444]
 
-## Phase 3: Automation Logic & Home Assistant Coordination
+## Phase 3: Automation Logic & Home Assistant Coordination [checkpoint: 47f327c]
 - [x] Task: Presence-Based Lighting Logic [eecaf01]
     - [x] Write Tests: Mock HA states and verify the agent triggers `turn_on`/`turn_off` correctly
     - [x] Implement Feature: Implement the core logic for `binary_sensor.cucina_picomotion` and `input_boolean.cucina_occupato`
 - [x] Task: Adaptive Luminosity Control [e59f575]
     - [x] Write Tests: Verify lights only turn on if luminosity is below the current learned threshold
     - [x] Implement Feature: Integrate real luminosity sensor data into the decision logic
-- [ ] Task: Conductor - User Manual Verification 'Automation Logic' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Automation Logic' (Protocol in workflow.md) [47f327c]
 
 ## Phase 4: Learning System (Manual Overrides)
 - [ ] Task: Override Detection
