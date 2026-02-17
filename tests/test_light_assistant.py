@@ -78,3 +78,21 @@ async def test_light_assistant_adaptive_threshold(mock_memory_manager):
     
     # Should turn ON because 15.0 < 20.0 (learned threshold)
     assert any(cmd["action"] == "turn_on" for cmd in result["commands"])
+
+@pytest.mark.asyncio
+async def test_light_assistant_detect_correction(mock_memory_manager):
+    graph = create_graph()
+    initial_state = HomeState()
+    
+    # Scenario: Agent wants to turn OFF (no motion), but user pressed button to turn ON
+    initial_state.lighting.rooms["cucina"] = {
+        "motion": False,
+        "status": "off",
+        "last_button_event": {"action": "press", "button": 1, "timestamp": "2026-02-17T01:00:00"},
+        "luminosity": 15.0
+    }
+    
+    await graph.ainvoke(initial_state)
+    
+    # Check if store_correction was called
+    assert mock_memory_manager.store_correction.called
