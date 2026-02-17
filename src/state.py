@@ -1,4 +1,4 @@
-from typing import Dict, Any
+from typing import Dict, Any, List
 from pydantic import BaseModel, Field
 
 class LightingState(BaseModel):
@@ -14,3 +14,4 @@ class HomeState(BaseModel):
     lighting: LightingState = Field(default_factory=LightingState)
     climate: ClimateState = Field(default_factory=ClimateState)
     power: PowerState = Field(default_factory=PowerState)
+    commands: List[Dict[str, Any]] = Field(default_factory=list)

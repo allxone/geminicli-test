@@ -6,11 +6,13 @@ def test_home_state_initialization():
     state = HomeState(
         lighting=LightingState(rooms={}),
         climate=ClimateState(rooms={}),
-        power=PowerState(current_consumption=0.0)
+        power=PowerState(current_consumption=0.0),
+        commands=[]
     )
     assert state.lighting.rooms == {}
     assert state.climate.rooms == {}
     assert state.power.current_consumption == 0.0
+    assert state.commands == []
 
 def test_home_state_validation():
     with pytest.raises(ValidationError):
@@ -18,5 +20,6 @@ def test_home_state_validation():
         HomeState(
             lighting=LightingState(rooms={}),
             climate=ClimateState(rooms={}),
-            power=PowerState(current_consumption="high")
+            power=PowerState(current_consumption="high"),
+            commands=[]
         )
