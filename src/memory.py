@@ -59,11 +59,12 @@ class MemoryManager:
             ids=[f"{entity_id}_{os.urandom(4).hex()}"]
         )
 
-    def get_relevant_preferences(self, query_text: str, n_results: int = 5) -> List[Dict[str, Any]]:
+    def get_relevant_preferences(self, query_text: str, n_results: int = 5, where: Optional[Dict[str, Any]] = None) -> List[Dict[str, Any]]:
         """Retrieves relevant user preferences based on current context."""
         results = self.collection.query(
             query_texts=[query_text],
-            n_results=n_results
+            n_results=n_results,
+            where=where
         )
         if results and results.get("metadatas"):
             return results["metadatas"][0]
