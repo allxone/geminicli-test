@@ -1,13 +1,13 @@
 # Implementation Plan: Light Assistant Pilot (Cucina & Sala Da Pranzo)
 
-## Phase 1: Memory Persistence (ChromaDB Integration)
+## Phase 1: Memory Persistence (ChromaDB Integration) [checkpoint: 71cb7f3]
 - [x] Task: ChromaDB Setup [8dee289]
     - [x] Write Tests: Ensure ChromaDB can initialize and store/retrieve simple preference vectors
     - [x] Implement Feature: Create a `MemoryManager` class to wrap ChromaDB operations
 - [x] Task: Preference Schema Definition [ec246c4]
     - [x] Write Tests: Validate the metadata schema for storing "corrections" (timestamp, luminosity, presence, entity_id)
     - [x] Implement Feature: Define the vector schema for light preferences
-- [ ] Task: Conductor - User Manual Verification 'Memory Persistence' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Memory Persistence' (Protocol in workflow.md) [71cb7f3]
 
 ## Phase 2: LangGraph Integration (Light Assistant Node)
 - [ ] Task: Light Assistant Node Implementation
