@@ -10,12 +10,12 @@
 - [x] Task: Conductor - User Manual Verification 'Memory Persistence' (Protocol in workflow.md) [71cb7f3]
 
 ## Phase 2: LangGraph Integration (Light Assistant Node)
-- [ ] Task: Light Assistant Node Implementation
-    - [ ] Write Tests: Ensure the `light_assistant` node correctly processes state and returns commands
-    - [ ] Implement Feature: Add the `light_assistant` node to the existing graph foundation
-- [ ] Task: State Expansion
-    - [ ] Write Tests: Validate that the shared state correctly holds data for the Cucina zone
-    - [ ] Implement Feature: Update `HomeState` to include detailed luminosity and presence flags for the pilot zone
+- [x] Task: Light Assistant Node Implementation [8c0dc7c]
+    - [x] Write Tests: Ensure the `light_assistant` node correctly processes state and returns commands
+    - [x] Implement Feature: Add the `light_assistant` node to the existing graph foundation
+- [x] Task: State Expansion [8c0dc7c]
+    - [x] Write Tests: Validate that the shared state correctly holds data for the Cucina zone
+    - [x] Implement Feature: Update `HomeState` to include detailed luminosity and presence flags for the pilot zone
 - [ ] Task: Conductor - User Manual Verification 'LangGraph Integration' (Protocol in workflow.md)
 
 ## Phase 3: Automation Logic & Home Assistant Coordination
