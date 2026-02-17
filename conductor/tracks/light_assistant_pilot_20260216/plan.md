@@ -37,7 +37,7 @@
 - [x] Task: Conductor - User Manual Verification 'Learning System' (Protocol in workflow.md) [3907198]
 
 ## Phase 5: Final Pilot Integration
-- [ ] Task: Pilot Deployment
-    - [ ] Write Tests: Integration test for the full cycle (Motion -> Light -> Manual Override -> Threshold Shift)
-    - [ ] Implement Feature: Finalize `main.py` to run the Light Assistant pilot in the background
+- [x] Task: Pilot Deployment [1f34a3a]
+    - [x] Write Tests: Integration test for the full cycle (Motion -> Light -> Manual Override -> Threshold Shift)
+    - [x] Implement Feature: Finalize `main.py` to run the Light Assistant pilot in the background
 - [ ] Task: Conductor - User Manual Verification 'Final Pilot Integration' (Protocol in workflow.md)
