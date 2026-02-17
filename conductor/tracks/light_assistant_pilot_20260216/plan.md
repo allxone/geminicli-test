@@ -28,12 +28,12 @@
 - [x] Task: Conductor - User Manual Verification 'Automation Logic' (Protocol in workflow.md) [47f327c]
 
 ## Phase 4: Learning System (Manual Overrides)
-- [ ] Task: Override Detection
-    - [ ] Write Tests: Ensure `event.cucina_switch_button_*` events are captured and identified as "corrections"
-    - [ ] Implement Feature: Implement the override listener using the `HomeAssistantClient`
-- [ ] Task: Reinforcement Learning Implementation
-    - [ ] Write Tests: Verify that successive manual overrides shift the activation threshold in ChromaDB
-    - [ ] Implement Feature: Create the feedback loop that updates preference weights based on user corrections
+- [x] Task: Override Detection [c84fcac]
+    - [x] Write Tests: Ensure `event.cucina_switch_button_*` events are captured and identified as "corrections"
+    - [x] Implement Feature: Implement the override listener using the `HomeAssistantClient`
+- [x] Task: Reinforcement Learning Implementation [c84fcac]
+    - [x] Write Tests: Verify that successive manual overrides shift the activation threshold in ChromaDB
+    - [x] Implement Feature: Create the feedback loop that updates preference weights based on user corrections
 - [ ] Task: Conductor - User Manual Verification 'Learning System' (Protocol in workflow.md)
 
 ## Phase 5: Final Pilot Integration
